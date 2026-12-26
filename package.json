@@ -1,0 +1,27 @@
+{
+  "name": "allmylinks",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "packageManager": "pnpm@11.24.0",
+  "dependencies": {
+    "@astrojs/rss": "^4.0.19",
+    "@fontsource-variable/montserrat": "^5.0.19",
+    "astro": "^7.2.7"
+  },
+  "description": "A simple Astro project to showcase your  links",
+  "main": "index.astro",
+  "keywords": [
+    "astro",
+    "allMyLinks",
+    "sofidev"
+  ],
+  "author": "SofiDev",
+  "license": "MIT"
+}
