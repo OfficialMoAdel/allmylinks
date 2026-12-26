@@ -58,4 +58,6 @@ const userLinks = [
 ]
 
 
-export { userData, userLinks, socialLinks };
+const latestLinkedinPost = "https://www.linkedin.com/posts/moadel-badwy_kubernetes-devops-cloud-share-7541919911451844608-tZX-/";
+
+export { userData, userLinks, socialLinks, latestLinkedinPost };

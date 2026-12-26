@@ -59,8 +59,8 @@ import ThemeIcon from "./ThemeIcon.astro";
     font-weight: 600;
     background: linear-gradient(
       243deg,
-      rgba(0, 4, 198, 0.9836309523809523) 1%,
-      rgba(132, 38, 255, 1) 74%
+      #059669 1%,
+      #111827 74%
     );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -68,8 +68,8 @@ import ThemeIcon from "./ThemeIcon.astro";
   :global(.dark) h1 {
     background: linear-gradient(
       243deg,
-      rgba(71, 242, 246, 0.9836309523809523) 1%,
-      rgba(132, 38, 255, 1) 74%
+      #34d399 1%,
+      #f3f4f6 74%
     );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -77,12 +77,14 @@ import ThemeIcon from "./ThemeIcon.astro";
 
   p {
     font-size: 1.8rem;
-    color: var(--button-hover);
+    color: #4b5563;
   }
 
-
+  :global(.dark) p {
+    color: #9ca3af;
+  }
 
   :global(.dark) .photo {
-    border: 3px solid aqua;
+    border: 3px solid var(--border-color);
   }
 </style>

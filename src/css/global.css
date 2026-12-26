@@ -2,29 +2,35 @@
 @import "@fontsource-variable/montserrat";
 
 :root {
-    --main-color: #2b007a;
-    --bg-color: #e4e2ea;
-    --cards: #d8ccff;
+    --main-color: #111827;
+    --secundary-color: #ffffff;
+    --bg-color: #f3f4f6;
+    --cards: #e5e7eb;
 
-    --button-flat: #6a00ff;
-    --button-hover: #770fff;
-    --button-active: #6a00ff;
-    --border-color: #9d70ff;
+    --button-flat: #059669;
+    --button-hover: #047857;
+    --button-active: #065f46;
+    --border-color: #10b981;
 
-    --text-bold-color: #2b007a;
-    --text-highligth: #770fff;
+    --text-bold-color: #111827;
+    --text-highligth: #059669;
 
-    --drop-shadow: 0px 4px 4px rgba(0, 0, 0, 0.333);
+    --drop-shadow: 0px 4px 16px rgba(17, 24, 39, 0.12);
 
-    --font-montserrat: 'Montserrat Variable', sans-serif;
+    --font-montserrat: 'Montserrat Variable', 'Cairo', sans-serif;
 
     /* Darkmode */
 
 }
 
 .dark {
-    --drop-shadow: 0px 4px 4px rgba(112, 112, 112, 0.281);
-    --bg-color: #0b0b0b;
+    --main-color: #f9fafb;
+    --bg-color: #0b0f14;
+    --cards: #1f2937;
+    --border-color: #10b981;
+    --text-bold-color: #f9fafb;
+    --text-highligth: #34d399;
+    --drop-shadow: 0px 4px 20px rgba(0, 0, 0, 0.55);
 
 }
 
@@ -54,4 +60,207 @@ main {
     box-shadow: var(--drop-shadow);
     border-radius: 12px;
     padding-bottom: 2rem;
+}
+
+/* LinkedIn Link Preview Card (Telegram / X style) */
+.linkedin__container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2.2rem 1.4rem 1rem;
+    gap: 1.4rem;
+}
+
+.linkedin__title {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--main-color);
+}
+
+.linkedin__title iconify-icon {
+    color: var(--button-flat);
+}
+
+.preview__card,
+.preview__card:link,
+.preview__card:visited {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.4rem 1.6rem;
+    border-radius: 12px;
+    border: 1px solid rgba(16, 185, 129, 0.28);
+    border-left: 4px solid var(--border-color);
+    background: #ffffff;
+    color: var(--main-color);
+    text-decoration: none;
+    box-shadow: var(--drop-shadow);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.preview__card:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-color);
+    box-shadow: 0 8px 24px rgba(5, 150, 105, 0.16);
+}
+
+.preview__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.preview__site {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--button-flat);
+    letter-spacing: 0.02em;
+}
+
+.preview__arrow {
+    color: #6b7280;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.preview__card:hover .preview__arrow {
+    color: var(--button-flat);
+    transform: translate(2px, -2px);
+}
+
+.preview__title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.45;
+    color: var(--main-color);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.preview__desc {
+    font-size: 1.38rem;
+    line-height: 1.65;
+    color: #4b5563;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.preview__media {
+    margin-top: 0.5rem;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--cards);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.preview__media img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.preview__card:hover .preview__media img {
+    transform: scale(1.015);
+}
+
+.linkedin__placeholder {
+    width: 100%;
+    min-height: 180px;
+    padding: 2.4rem 2rem;
+    border-radius: 12px;
+    border: 2px dashed var(--border-color);
+    background: var(--cards);
+    color: var(--main-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+}
+
+.linkedin__placeholder iconify-icon {
+    color: var(--button-flat);
+}
+
+.placeholder__heading {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.placeholder__hint {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+.placeholder__hint code {
+    background: rgba(5, 150, 105, 0.14);
+    color: var(--text-highligth);
+    padding: 0.2rem 0.5rem;
+    border-radius: 6px;
+    font-size: 1.3rem;
+}
+
+.dark .linkedin__title,
+.dark .linkedin__title iconify-icon {
+    color: #34d399;
+}
+
+.dark .preview__card,
+.dark .preview__card:link,
+.dark .preview__card:visited {
+    background: #141b24;
+    border-color: rgba(16, 185, 129, 0.25);
+    border-left: 4px solid #10b981;
+    color: #f3f4f6;
+}
+
+.dark .preview__card:hover {
+    background: #18212d;
+    border-color: #34d399;
+    box-shadow: 0 8px 26px rgba(16, 185, 129, 0.18);
+}
+
+.dark .preview__site {
+    color: #34d399;
+}
+
+.dark .preview__title {
+    color: #f9fafb;
+}
+
+.dark .preview__desc {
+    color: #cbd5e1;
+}
+
+.dark .preview__arrow {
+    color: #9ca3af;
+}
+
+.dark .preview__card:hover .preview__arrow {
+    color: #34d399;
+}
+
+.dark .preview__media {
+    border-color: rgba(255, 255, 255, 0.08);
+}
+
+.dark .linkedin__placeholder {
+    background: rgba(16, 185, 129, 0.08);
+    color: #f9fafb;
+}
+
+.dark .linkedin__placeholder iconify-icon {
+    color: #34d399;
 }

@@ -75,8 +75,8 @@ import { socialLinks } from "../data/userData.js";
   }
 
   .iconify {
-    color: rgb(60, 60, 60);
-    transition: color 0.4s ease;
+    color: #374151;
+    transition: color 0.3s ease;
     &&:hover {
       color: var(--button-flat);
     }
@@ -85,13 +85,16 @@ import { socialLinks } from "../data/userData.js";
     }
   }
   :global(.dark) .iconify {
-    color: var(--cards);
+    color: #d1d5db;
+    &&:hover {
+      color: #34d399;
+    }
   }
   :global(.dark) .social__btn {
-      color: rgb(0, 183, 170);
+      color: #34d399;
     }
     :global(.dark)  .social__btn:hover span {
-      color: black;
-      background: rgb(80, 251, 231);
+      color: #0b0f14;
+      background: #34d399;
     }
 </style>

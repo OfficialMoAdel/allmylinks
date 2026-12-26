@@ -53,6 +53,8 @@ import { userLinks } from "../data/userData.js";
     border-radius: 12px;
     min-width: 30rem;
     width: 100%;
+    font-weight: 500;
+    transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
 
     &&:hover {
       background-color: var(--button-hover);
@@ -64,17 +66,12 @@ import { userLinks } from "../data/userData.js";
   }
 
   :global(.dark) .boton {
-    background: transparent;
+    background: rgba(16, 185, 129, 0.08);
     border: solid 2px var(--border-color);
-    color: aqua;
+    color: #34d399;
   }
   :global(.dark) .boton:hover {
-    background: rgb(179, 156, 255);
-    background: radial-gradient(
-      circle,
-      rgba(179, 156, 255, 1) 0%,
-      rgba(124, 25, 252, 1) 100%
-    );
-    color: black;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: #0b0f14;
   }
 </style>
