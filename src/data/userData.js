@@ -1,8 +1,8 @@
 const userData = [
   {
-    userName: "Sofia Osorio",
-    userDesc: "Web Developer",
-    userPic: "https://github.com/SofiDevO.png",
+    userName: "Mohamed Adel",
+    userDesc: "Cloud Engineer",
+    userPic: "https://github.com/OfficialMoAdel.png",
     userPicDark: "/img/pedro_raccon.gif",
   },
 ];
@@ -13,27 +13,27 @@ const userData = [
 const socialLinks = [
   {
     socialName: "LinkedIn",
-    socialUl: "#",
+    socialUl: "https://link.moadel.eu.org/LinkedIn",
     socialIcon: "mingcute:linkedin-fill",
   },
   {
     socialName: "GitHub",
-    socialUl: "https://github.com/SofiDevO/allmylinks",
+    socialUl: "https://link.moadel.eu.org/GitHub",
     socialIcon: "fa6-brands:github-alt",
   },
   {
-    socialName: "Instagram",
-    socialUl: "#",
-    socialIcon: "ri:instagram-fill",
+    socialName: "Telegram",
+    socialUl: "https://link.moadel.eu.org/Telegram",
+    socialIcon: "akar-icons:telegram-fill",
   },
   {
     socialName: "X",
-    socialUl: "#",
+    socialUl: "https://link.moadel.eu.org/X",
     socialIcon: "prime:twitter",
   },
   {
     socialName: "Whatsapp",
-    socialUl: "#",
+    socialUl: "https://link.moadel.eu.org/Whatsapp",
     socialIcon: "mingcute:whatsapp-fill",
   },
 ];
@@ -45,15 +45,15 @@ const userLinks = [
         icon:"ant-design:code-filled"
     },
     {
-        title: "Sucríbete a mi canal",
+        title: "Subscribe to my channel",
         link:"https://www.youtube.com/channel/UC36_js-krsAHAEAWpEDhHtw",
         icon:"mingcute:youtube-fill"
 
     },
     {
-        title: "Únete a Discord",
-        link:"https://discord.com/invite/wjERezH2",
-        icon:"ic:outline-discord"
+        title: "My CV",
+        link:"https://link.moadel.eu.org/CV",
+        icon:"academicons:cv-square"
     },
 ]
 
